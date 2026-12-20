@@ -1,5 +1,4 @@
-
-category,review_id,product_id,rating,verified_purchase,helpful_votes,review_length_chars,contains_image,sentiment
+contains_imageategory,review_id,product_id,rating,verified_purchase,helpful_votes,review_length_chars,contains_image,sentiment
 Electronics,REV001,P101,5,1,12,120,1,positive
 Beauty,REV002,P102,4,1,8,90,0,positive
 Books,REV003,P103,3,0,4,75,0,neutral
